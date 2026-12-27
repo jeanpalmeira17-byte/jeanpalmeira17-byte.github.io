@@ -235,6 +235,116 @@ const labels={
   "Vedi immagini"
  ]
 };
+Object.assign(labels,{
+ "Do primeiro código à criação de páginas para a web. Edição digital disponível na loja Kindle.": [
+  "From your first lines of HTML to building web pages. Digital edition available in the Kindle Store.",
+  "Desde las primeras líneas de HTML hasta la creación de páginas web. Edición digital disponible en la tienda Kindle.",
+  "Des premières lignes de HTML à la création de pages web. Édition numérique disponible dans la boutique Kindle.",
+  "Dalle prime righe di HTML alla creazione di pagine web. Edizione digitale disponibile nel Kindle Store."
+ ],
+ "Guia para organizar e apresentar as fontes de um trabalho acadêmico.": [
+  "A guide to organizing and citing sources in academic writing.",
+  "Guía para organizar y citar las fuentes de un trabajo académico.",
+  "Guide pour organiser et citer les sources d’un travail universitaire.",
+  "Guida per organizzare e citare le fonti di un lavoro accademico."
+ ],
+ "Como indicar a fonte de uma foto ou explicar o que mudou em uma figura adaptada? Aprenda a elaborar legendas, registrar licenças e apresentar gráficos em trabalhos acadêmicos.": [
+  "How do you credit a photo or explain changes to a figure? Learn to write captions, record licenses and present charts in academic papers.",
+  "¿Cómo citar una foto o explicar los cambios en una figura adaptada? Aprende a redactar pies de figura, indicar licencias y presentar gráficos en trabajos académicos.",
+  "Comment citer une photo ou expliquer les modifications d’une figure adaptée ? Apprenez à rédiger des légendes, à indiquer les licences et à présenter des graphiques dans vos travaux universitaires.",
+  "Come citare una foto o spiegare le modifiche a una figura? Impara a scrivere didascalie, indicare le licenze e presentare grafici nei lavori accademici."
+ ],
+ "Quando usar uma tabela e quando escolher um quadro? Veja como organizar dados, indicar fontes e conferir percentuais antes de apresentar seus resultados em um artigo ou TCC.": [
+  "When should you use a data table or a comparison chart? Learn how to organize data, cite sources and check percentages before presenting your findings in a paper or thesis.",
+  "¿Cuándo usar una tabla o un cuadro? Aprende a organizar datos, indicar fuentes y comprobar porcentajes antes de presentar tus resultados en un artículo o trabajo de fin de grado.",
+  "Quand choisir un tableau de données ou un tableau comparatif ? Apprenez à organiser vos données, citer vos sources et vérifier les pourcentages avant de présenter vos résultats dans un article ou un mémoire.",
+  "Quando usare una tabella di dati o un quadro comparativo? Scopri come organizzare i dati, citare le fonti e verificare le percentuali prima di presentare i risultati in un articolo o in una tesi."
+ ],
+ "Aprenda a organizar a lógica de um programa em C. São oito aulas em PDF do professor Jean Palmeira Santos para estudar no seu ritmo e consultar enquanto escreve seus códigos.": [
+  "Learn to organize the logic of a C program with eight PDF lessons by Jean Palmeira Santos. Study at your own pace and refer back to them as you code.",
+  "Aprende a organizar la lógica de un programa en C con ocho clases en PDF de Jean Palmeira Santos. Estudia a tu ritmo y consúltalas mientras programas.",
+  "Apprenez à structurer un programme en C avec huit cours en PDF de Jean Palmeira Santos. Avancez à votre rythme et consultez les leçons en programmant.",
+  "Impara a strutturare un programma in C con otto lezioni in PDF di Jean Palmeira Santos. Studia al tuo ritmo e consultale mentre programmi."
+ ],
+ "Oito imagens em pixel art isométrico com fundo transparente para aulas, apostilas e apresentações. Baixe os PNGs no eduCAPES e consulte o modelo de crédito a Jean Palmeira Santos. Licença CC BY-NC 4.0.": [
+  "Eight isometric pixel art images with transparent backgrounds for lessons, handouts and presentations. Download the PNGs on eduCAPES and see how to credit Jean Palmeira Santos. CC BY-NC 4.0 license.",
+  "Ocho imágenes de arte píxel isométrico con fondo transparente para clases, apuntes y presentaciones. Descarga los PNG en eduCAPES y consulta cómo citar a Jean Palmeira Santos. Licencia CC BY-NC 4.0.",
+  "Huit illustrations en pixel art isométrique sur fond transparent pour vos cours, supports et présentations. Téléchargez les PNG sur eduCAPES et consultez le modèle de crédit à Jean Palmeira Santos. Licence CC BY-NC 4.0.",
+  "Otto immagini in pixel art isometrica con sfondo trasparente per lezioni, dispense e presentazioni. Scarica i PNG su eduCAPES e consulta il modello per citare Jean Palmeira Santos. Licenza CC BY-NC 4.0."
+ ],
+ "Oito maquetes isométricas de sensores aplicados à fruticultura do morango.": [
+  "Eight isometric models showing how sensors are used in strawberry cultivation.",
+  "Ocho maquetas isométricas de sensores aplicados al cultivo de fresas.",
+  "Huit maquettes isométriques illustrant les capteurs utilisés dans la culture des fraises.",
+  "Otto modelli isometrici di sensori utilizzati nella coltivazione delle fragole."
+ ],
+ "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito maquetes isométricas de sensores aplicados à fruticultura do morango.": [
+  "Independent academic work · Palmeira Santos, Jean\n\nEight isometric models showing how sensors are used in strawberry cultivation.",
+  "Producción académica independiente · Palmeira Santos, Jean\n\nOcho maquetas isométricas de sensores aplicados al cultivo de fresas.",
+  "Production universitaire indépendante · Palmeira Santos, Jean\n\nHuit maquettes isométriques illustrant les capteurs utilisés dans la culture des fraises.",
+  "Produzione accademica indipendente · Palmeira Santos, Jean\n\nOtto modelli isometrici di sensori utilizzati nella coltivazione delle fragole."
+ ],
+ "Oito imagens em PNG com fundo transparente sobre sensores, instrumentação e automação. Licença CC BY-NC 4.0.": [
+  "Eight transparent PNG images illustrating sensors, instrumentation and automation. CC BY-NC 4.0 license.",
+  "Ocho imágenes PNG con fondo transparente sobre sensores, instrumentación y automatización. Licencia CC BY-NC 4.0.",
+  "Huit images PNG sur fond transparent consacrées aux capteurs, à l’instrumentation et à l’automatisation. Licence CC BY-NC 4.0.",
+  "Otto immagini PNG con sfondo trasparente su sensori, strumentazione e automazione. Licenza CC BY-NC 4.0."
+ ],
+ "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito imagens em PNG com fundo transparente sobre sensores, instrumentação e automação. Licença CC BY-NC 4.0.": [
+  "Independent academic work · Palmeira Santos, Jean\n\nEight transparent PNG images illustrating sensors, instrumentation and automation. CC BY-NC 4.0 license.",
+  "Producción académica independiente · Palmeira Santos, Jean\n\nOcho imágenes PNG con fondo transparente sobre sensores, instrumentación y automatización. Licencia CC BY-NC 4.0.",
+  "Production universitaire indépendante · Palmeira Santos, Jean\n\nHuit images PNG sur fond transparent consacrées aux capteurs, à l’instrumentation et à l’automatisation. Licence CC BY-NC 4.0.",
+  "Produzione accademica indipendente · Palmeira Santos, Jean\n\nOtto immagini PNG con sfondo trasparente su sensori, strumentazione e automazione. Licenza CC BY-NC 4.0."
+ ],
+ "Oito imagens em PNG com fundo transparente para aulas e apostilas sobre encoder rotativo, sensor capacitivo, vazão, pH, vibração, distância a laser, umidade do ar e fumaça. Licença CC BY-NC 4.0.": [
+  "Eight transparent PNGs for lessons and handouts covering rotary encoders, capacitive sensors, flow, pH, vibration, laser distance measurement, humidity and smoke. CC BY-NC 4.0 license.",
+  "Ocho PNG transparentes para clases y apuntes sobre codificadores rotativos, sensores capacitivos, caudal, pH, vibración, distancia por láser, humedad del aire y humo. Licencia CC BY-NC 4.0.",
+  "Huit PNG transparents pour les cours et supports sur les codeurs rotatifs, les capteurs capacitifs, le débit, le pH, les vibrations, la mesure de distance par laser, l’humidité de l’air et la fumée. Licence CC BY-NC 4.0.",
+  "Otto PNG trasparenti per lezioni e dispense su encoder rotativi, sensori capacitivi, portata, pH, vibrazioni, distanza laser, umidità dell’aria e fumo. Licenza CC BY-NC 4.0."
+ ],
+ "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito imagens em PNG com fundo transparente para aulas e apostilas sobre encoder rotativo, sensor capacitivo, vazão, pH, vibração, distância a laser, umidade do ar e fumaça. Licença CC BY-NC 4.0.": [
+  "Independent academic work · Palmeira Santos, Jean\n\nEight transparent PNGs for lessons and handouts covering rotary encoders, capacitive sensors, flow, pH, vibration, laser distance measurement, humidity and smoke. CC BY-NC 4.0 license.",
+  "Producción académica independiente · Palmeira Santos, Jean\n\nOcho PNG transparentes para clases y apuntes sobre codificadores rotativos, sensores capacitivos, caudal, pH, vibración, distancia por láser, humedad del aire y humo. Licencia CC BY-NC 4.0.",
+  "Production universitaire indépendante · Palmeira Santos, Jean\n\nHuit PNG transparents pour les cours et supports sur les codeurs rotatifs, les capteurs capacitifs, le débit, le pH, les vibrations, la mesure de distance par laser, l’humidité de l’air et la fumée. Licence CC BY-NC 4.0.",
+  "Produzione accademica indipendente · Palmeira Santos, Jean\n\nOtto PNG trasparenti per lezioni e dispense su encoder rotativi, sensori capacitivi, portata, pH, vibrazioni, distanza laser, umidità dell’aria e fumo. Licenza CC BY-NC 4.0."
+ ],
+ "Professora Dra. Rafaela Cordeiro Gama": [
+  "Professor Rafaela Cordeiro Gama, PhD",
+  "Profesora Dra. Rafaela Cordeiro Gama",
+  "Professeure Rafaela Cordeiro Gama",
+  "Prof.ssa Rafaela Cordeiro Gama"
+ ],
+ "À minha orientadora de iniciação científica, agradeço por acolher minha ideia de criar uma apostila para o ensino de HTML e por me ajudar a transformá-la em uma pesquisa.": [
+  "To my undergraduate research adviser, thank you for welcoming my idea for an HTML teaching guide and helping me turn it into a research project.",
+  "A mi tutora de iniciación científica, gracias por acoger mi idea de crear un manual para enseñar HTML y ayudarme a convertirla en un proyecto de investigación.",
+  "Merci à ma directrice de recherche d’avoir accueilli mon idée de créer un manuel pour enseigner le HTML et de m’avoir aidé à en faire un projet de recherche.",
+  "Ringrazio la mia tutor di ricerca per aver accolto la mia idea di creare una dispensa per insegnare HTML e per avermi aiutato a trasformarla in un progetto di ricerca."
+ ],
+ "Professor Dr. Juliano Schimiguel": [
+  "Professor Juliano Schimiguel, PhD",
+  "Profesor Dr. Juliano Schimiguel",
+  "Professeur Juliano Schimiguel",
+  "Prof. Juliano Schimiguel"
+ ],
+ "Ao professor e amigo Juliano, agradeço por cada conversa, pelos ensinamentos e pelo incentivo. Sua dedicação à educação e à pesquisa inspira minha trajetória como professor.": [
+  "To my teacher and friend Juliano, thank you for every conversation, for all you have taught me and for your encouragement. Your dedication to education and research inspires my own teaching.",
+  "A mi profesor y amigo Juliano, gracias por cada conversación, por tus enseñanzas y por tu apoyo. Tu dedicación a la educación y a la investigación inspira mi labor docente.",
+  "À mon professeur et ami Juliano, merci pour nos conversations, tes enseignements et tes encouragements. Ton engagement pour l’éducation et la recherche inspire mon travail d’enseignant.",
+  "Al mio professore e amico Juliano, grazie per ogni conversazione, per gli insegnamenti e per l’incoraggiamento. La tua dedizione all’istruzione e alla ricerca ispira il mio lavoro di docente."
+ ],
+ "Professor Me. Helder Yukio Okuno": [
+  "Professor Helder Yukio Okuno",
+  "Profesor Helder Yukio Okuno",
+  "Professeur Helder Yukio Okuno",
+  "Prof. Helder Yukio Okuno"
+ ],
+ "Ao meu colega de trabalho e amigo Helder, agradeço pela amizade que nasceu da nossa convivência. Sua dedicação à educação e à tecnologia no Rio de Janeiro inspira minha trajetória como professor.": [
+  "To my colleague and friend Helder, thank you for the friendship that grew out of our work together. Your dedication to education and technology in Rio de Janeiro inspires me as a teacher.",
+  "A mi colega y amigo Helder, gracias por la amistad que nació al trabajar juntos. Tu dedicación a la educación y la tecnología en Río de Janeiro inspira mi trayectoria docente.",
+  "À mon collègue et ami Helder, merci pour l’amitié née de notre travail commun. Ton engagement pour l’éducation et la technologie à Rio de Janeiro inspire mon parcours d’enseignant.",
+  "Al mio collega e amico Helder, grazie per l’amicizia nata lavorando insieme. La tua dedizione all’istruzione e alla tecnologia a Rio de Janeiro ispira il mio percorso di docente."
+ ]
+});
 const languages=['pt','en','es','fr','it'], key='biblioteca-idioma';
 const picker=document.getElementById('idioma-site');
 let lang='pt';
@@ -242,6 +352,7 @@ try {const previous=localStorage.getItem(key);if(languages.includes(previous))la
 const translate=(s)=>labels[s]?.[languages.indexOf(lang)-1]??s;
 function phrase(s){
  if(labels[s])return translate(s);
+ if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
  if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
  if(s.includes(' · '))return s.split(' · ').map(phrase).join(' · ');
  return s.replace(/^(.*?)([\s　]*[↗↓↑]| PDF| \(?\d+\)?)$/,(_,label,end)=>translate(label)+end);
@@ -254,9 +365,9 @@ function render(){
  document.documentElement.lang=lang==='pt'?'pt-BR':lang;
  picker.value=lang;
  picker.setAttribute('aria-label',translate('Idioma'));
- const selector='nav a,header section>small,header section>h1 span,header section>p,header section>.cta,header svg text,#acervo,#tipo option,#area option,article>small,article summary,.actions a,.actions button,#zero,footer a,#gal button,#gal a,aside small';
+ const selector='nav a,header section>small,header section>h1 span,header section>p,header section>.cta,header svg text,#acervo,#tipo option,#area option,article>small,article summary,article details p,aside h2,aside p,.actions a,.actions button,#zero,footer a,#gal button,#gal a,aside small';
  for(const el of document.querySelectorAll(selector)){
-  if(el.matches('header section>p')&&!document.querySelector('#acervo'))continue;
+  
   for(const node of el.childNodes){
    if(node.nodeType!==3)continue;
    if(!originals.has(node))originals.set(node,node.data);
