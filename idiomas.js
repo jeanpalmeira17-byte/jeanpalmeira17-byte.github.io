@@ -350,6 +350,8 @@ const picker=document.getElementById('idioma-site');
 let lang='pt';
 try {const previous=localStorage.getItem(key);if(languages.includes(previous))lang=previous} catch {}
 const translate=(s)=>labels[s]?.[languages.indexOf(lang)-1]??s;
+const requested=new URLSearchParams(location.search).get('lang');
+if(languages.includes(requested)){lang=requested;try{localStorage.setItem(key,lang)}catch{}}
 function phrase(s){
  if(labels[s])return translate(s);
  if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
@@ -383,6 +385,9 @@ function render(){
 }
 picker.addEventListener('change',()=>{
  lang=picker.value;
+ const url=new URL(location.href);
+ if(lang==='pt')url.searchParams.delete('lang');else url.searchParams.set('lang',lang);
+ history.replaceState(null,'',url);
  try{localStorage.setItem(key,lang)}catch{}
  render();
 });
