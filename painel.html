@@ -3,8 +3,10 @@
 <p id="status" role="status">Carregando acervo…</p><form id="form" hidden><label>O que deseja fazer?<select id="pick"><option value="">＋ Cadastrar novo material</option></select></label>
 <label>Título<input required id="name" maxlength="160" placeholder="Ex.: Sensores de temperatura"></label>
 <div class="grid"><label>Área<input id="area" list="areas" required placeholder="Escolha ou digite uma área"><datalist id="areas"><option>Programação</option><option>ABNT</option><option>Agronegócio</option><option>Eletrônica</option></datalist></label><label>Formato<select id="type"><option>Livros</option><option>Livros PDF</option><option>PDF</option><option>Slides</option><option>Canva</option><option>Imagens</option><option>Galeria</option><option>Código</option><option>Vídeo</option><option>Link</option></select></label></div>
-<label>Descrição<textarea rows="2" id="desc" placeholder="O que o leitor vai encontrar?"></textarea></label><label>Link público<input type="url" id="url" placeholder="https://…" pattern="https://.+"></label><small>Use o endereço da Amazon, do eduCAPES, do grupo de imagens, do PDF ou o link de visualização do Canva. Para uma galeria local, deixe em branco.</small>
-<label>Link gratuito no eduCAPES (opcional)<input type="url" id="free" placeholder="https://educapes.capes.gov.br/…" pattern="https://.+"></label><label>Texto do botão<input id="label" placeholder="Ex.: Conhecer o grupo"></label>
+<label>Descrição<textarea rows="2" id="desc" placeholder="O que o leitor vai encontrar?"></textarea></label><label>Onde o material está disponível?<select id="dest"><option value="amazon">Somente Amazon</option><option value="edu">Somente eduCAPES</option><option value="both">Amazon e eduCAPES</option><option value="other">Outro link (Canva, PDF, grupo ou site)</option><option value="photos">Somente imagens, sem link</option></select></label>
+<label id="primary"><span id="promptUrl">Link da Amazon</span><input type="url" id="url" placeholder="https://www.amazon.com.br/dp/…"></label>
+<label id="secondary">Link do eduCAPES<input type="url" id="free" placeholder="https://educapes.capes.gov.br/handle/capes/…"></label>
+<label id="caption">Texto do botão<input id="label" placeholder="Abrir material"></label><small id="hint"></small>
 <label>Capa ou grupo de imagens<input id="files" type="file" multiple accept="image/jpeg,image/png,image/webp"></label><small>Selecione uma ou várias fotos. A primeira vira capa. As imagens são reduzidas para exibição na web. Guarde os originais.</small><div id="pics"></div>
 <button id="save">Adicionar ao rascunho</button><button type="button" class="soft" id="clear">Novo material</button><button type="button" class="soft" hidden id="remove">Retirar do rascunho</button></form>
 <section><h2 id="count">Publicação</h2><p>Você pode reunir vários cadastros antes de publicar. Se sair, importe o arquivo salvo para continuar.</p><button disabled id="exportar">1 · Preparar publicação</button><label>Recuperar rascunho salvo<input type="file" id="importar" accept=".json"></label></section>
@@ -14,12 +16,29 @@ let data=[],pics=[],dirty=false,changed=false
 function say(t){$('status').textContent=t}
 function update(){pick.length=1;data.forEach(d=>pick.add(new Option('Editar · '+d.name,d.id)));$('count').textContent=data.length+' materiais no catálogo';$('exportar').disabled=false;form.hidden=false}
 function preview(){$('pics').replaceChildren();pics.forEach((v,i)=>{let b=document.createElement('button'),im=new Image();im.src=v;b.type='button';b.className='soft';b.append(im,'Remover ×');b.onclick=()=>{pics.splice(i,1);dirty=true;preview()};$('pics').append(b)})}
-function edit(id){let item=data.find(d=>d.id===id);form.reset();pick.value=id;fields.forEach(k=>$(k).value=item?.[k]??(k==='type'?'Livros':''));if(item?.id==='html5')$('free').value=item.free??'https://educapes.capes.gov.br/handle/capes/1194245';let locked=item?.url.startsWith('#');if(locked)$('url').value='';$('url').disabled=!!locked;$('remove').hidden=!item||['html5','abnt','slides','imagem','aulas'].includes(id);pics=[...item?.pics||[]];preview();dirty=false;$('save').textContent=item?'Salvar no rascunho':'Adicionar ao rascunho'}
-form.oninput=e=>{if(e.target!==pick)dirty=true}
+const dest=$('dest')
+function sync(){
+let v=dest.value,am=['amazon','both'].includes(v),ed=['edu','both'].includes(v)
+for(let [box,k,active] of [['primary','url',am||v==='other'],['secondary','free',ed],['caption','label',v==='other']]){
+$(box).style.display=active?'block':'none';$(k).disabled=!active;$(k).required=active&&k!=='label'}
+$('promptUrl').textContent=am?'Link da Amazon':'Link público'
+$('url').placeholder=am?'https://www.amazon.com.br/dp/…':'https://…'
+$('hint').textContent=v==='photos'?'Escolha uma ou mais imagens abaixo.':v==='other'?'Cole o link público de visualização.':[am?'Comprar na Amazon':'',ed?'Acessar grátis no eduCAPES':''].filter(Boolean).join('  • ')
+}
+dest.onchange=sync
+$('type').onchange=()=>{if(!$('url').value&&!$('free').value){dest.value=$('type').value.startsWith('Livros')?'amazon':['Imagens','Galeria'].includes($('type').value)?'photos':'other';sync()}}
+function edit(id){let item=data.find(d=>d.id===id);form.reset();pick.value=id;fields.forEach(k=>$(k).value=item?.[k]??(k==='type'?'Livros':''));if(item?.id==='html5')$('free').value=item.free??'https://educapes.capes.gov.br/handle/capes/1194245';if(/^https?:\/\/educapes\.capes\.gov\.br\//i.test($('url').value)){$('free').value=$('url').value;$('url').value=''}
+dest.value=!item?'amazon':$('free').value?($('url').value?'both':'edu'):!item.url?'photos':item.url.includes('amazon.')||item.url.includes('amzn.')?'amazon':'other';sync();$('remove').hidden=!item||['html5','abnt','slides','imagem','aulas'].includes(id);pics=[...item?.pics||[]];preview();dirty=false;$('save').textContent=item?'Salvar no rascunho':'Adicionar ao rascunho'}
+sync();form.oninput=e=>{if(e.target!==pick)dirty=true}
 pick.onchange=()=>edit(pick.value);$('clear').onclick=()=>edit('')
 $('files').onchange=async e=>{$('save').disabled=true;try{for(let f of e.target.files){let im=await createImageBitmap(f),c=document.createElement('canvas'),r=Math.min(1,1450/Math.max(im.width,im.height));c.width=im.width*r;c.height=im.height*r;c.getContext('2d').drawImage(im,0,0,c.width,c.height);im.close();pics.push(c.toDataURL('image/webp',.84));preview()}}catch{alert('Use uma imagem JPG, PNG ou WebP válida.')}finally{$('save').disabled=false;e.target.value=''}}
 function refresh(){changed=true;update();edit('');$('send').hidden=true;say('Rascunho atualizado. Prepare a publicação abaixo.');$('exportar').scrollIntoView({block:'center'})}
-form.onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(fields.map(k=>[k,$(k).value.trim()])),i=data.findIndex(a=>a.id===pick.value);if($('url').disabled)d.url=data[i].url;if(!d.name||!d.area||(!d.url&&!d.free&&!pics.length))return alert('Informe título, área e pelo menos um link ou uma imagem.');d.id=pick.value||'m-'+crypto.randomUUID();d.pics=pics;d.label=d.label||'Abrir material';if(i<0)data.push(d);else data[i]=d;refresh()}
+form.onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(fields.map(k=>[k,$(k).value.trim()])),i=data.findIndex(a=>a.id===pick.value);let v=dest.value
+if($('url').disabled)d.url=''
+if($('free').disabled)d.free=''
+for(let k of ['url','free'])if(d[k]){let u=new URL(d[k]);if(!['https:','http:'].includes(u.protocol))return alert('Use um link https://');u.protocol='https:';if(k==='free'&&u.hostname!=='educapes.capes.gov.br')return alert('Confira o endereço do eduCAPES.');if(k==='url'&&v!=='other'&&!/(^|\.)(amazon\.com(\.br)?|amzn\.to|amzn\.eu|a\.co)$/i.test(u.hostname))return alert('Confira o link da Amazon.');d[k]=u.href}
+if(v==='edu'){d.url=d.free;d.free='';d.label='Acessar grátis no eduCAPES'}else if(v==='amazon'||v==='both')d.label='Comprar na Amazon';else if(v==='photos')d.label=''
+if(!d.name||!d.area||(!d.url&&!d.free&&!pics.length))return alert('Informe título, área e pelo menos um link ou uma imagem.');d.id=pick.value||'m-'+crypto.randomUUID();d.pics=pics;d.label=d.label||'Abrir material';if(i<0)data.push(d);else data[i]=d;refresh()}
 $('remove').onclick=()=>{if(confirm('Retirar este cadastro da próxima publicação?')){data=data.filter(d=>d.id!==pick.value);refresh()}}
 $('exportar').onclick=()=>{if(dirty)return alert('Salve o material no rascunho primeiro.');let b=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});if(b.size>24e6)return alert('Acervo muito grande. Use links públicos para galerias maiores.');let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='acervo.json';a.click();changed=false;$('send').hidden=false;$('send').scrollIntoView();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
 function load(d){if(!Array.isArray(d)||!d.every(x=>Array.isArray(x.pics)&&typeof x.name==='string'&&typeof x.url==='string'))throw Error();data=d;update();edit('');say('')}
