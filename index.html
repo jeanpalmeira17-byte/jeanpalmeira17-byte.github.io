@@ -32,7 +32,7 @@ for(let v of new Set(['Programação','ABNT','Agronegócio','Eletrônica',...dat
 for(let d of data){
 let c=document.getElementById(d.id),old=c?.querySelector('.actions a'),detail=['html5','abnt'].includes(d.id)
 if(!c){c=el('article','');c.id=d.id;$('#lista').append(c)}
-c.dataset.type=d.type+((d.url.includes('educapes.capes.gov.br')||(d.free??(d.id==='html5')))&&!d.type.includes('PDF')?' PDF':'');c.dataset.area=d.area;c.replaceChildren()
+c.dataset.type=d.type+(d.type.startsWith('Livros')&&(d.url.includes('educapes.capes.gov.br')||(d.free??(d.id==='html5')))&&!d.type.includes('PDF')?' PDF':'');c.dataset.area=d.area;c.replaceChildren()
 let name=el('h3',d.name),actions=el('div','');actions.className='actions'
 if(detail){let a=el('a',d.name+' ↗');a.href=d.id+'.html';name.replaceChildren(a)}
 if(d.pics.length){let im=new Image();im.src=d.pics[0];im.alt=d.name;im.className='cover';let b=el('button','');b.style='border:0;padding:0;background:transparent';b.append(im);c.append(b)
