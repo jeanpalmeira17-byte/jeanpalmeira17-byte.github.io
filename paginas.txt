@@ -7,3 +7,4 @@ https://jeanpalmeira17-byte.github.io/sensores-02.html
 https://jeanpalmeira17-byte.github.io/sensores-03.html
 https://jeanpalmeira17-byte.github.io/programacao-em-c.html
 https://jeanpalmeira17-byte.github.io/imagens-abnt.html
+https://jeanpalmeira17-byte.github.io/tabelas-abnt.html

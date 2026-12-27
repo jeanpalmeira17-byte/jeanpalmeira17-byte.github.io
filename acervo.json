@@ -36,6 +36,18 @@
     ]
   },
   {
+    "id": "tabelas-abnt",
+    "type": "Livros PDF",
+    "area": "ABNT",
+    "name": "Tabelas e quadros em trabalhos acadêmicos",
+    "desc": "Quando usar uma tabela e quando escolher um quadro? Veja como organizar dados, indicar fontes e conferir percentuais antes de apresentar seus resultados em um artigo ou TCC.",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194264",
+    "label": "Acessar grátis no eduCAPES",
+    "pics": [
+      "capa-tabelas-abnt.png"
+    ]
+  },
+  {
     "id": "programacao-em-c",
     "area": "Programação",
     "type": "Aulas PDF",
