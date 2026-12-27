@@ -24,6 +24,19 @@
     ]
   },
   {
+    "id": "programacao-em-c",
+    "area": "Programação",
+    "type": "Aulas PDF",
+    "name": "Programação Estruturada em Linguagem C",
+    "desc": "Aprenda a organizar a lógica de um programa em C. São oito aulas em PDF do professor Jean Palmeira Santos para estudar no seu ritmo e consultar enquanto escreve seus códigos.",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/programacao-estruturada-em-c-8-aulas-em-pdf/J109075150V",
+    "label": "Comprar na Hotmart",
+    "pics": [
+      "capa-programacao-em-c.jpg"
+    ],
+    "free": ""
+  },
+  {
     "id": "sensores-01",
     "area": "Eletrônica",
     "type": "Imagens",
