@@ -354,9 +354,8 @@ const requested=new URLSearchParams(location.search).get('lang');
 if(languages.includes(requested)){lang=requested;try{localStorage.setItem(key,lang)}catch{}}
 function phrase(s){
  if(labels[s])return translate(s);
- if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
- if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
  if(s.includes(' · '))return s.split(' · ').map(phrase).join(' · ');
+ if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
  return s.replace(/^(.*?)([\s　]*[↗↓↑]| PDF| \(?\d+\)?)$/,(_,label,end)=>translate(label)+end);
 }
 window.addEventListener('pageshow',()=>{try{const saved=localStorage.getItem(key);if(languages.includes(saved)&&saved!==lang){lang=saved;render()}}catch{}});
@@ -379,6 +378,9 @@ function render(){
  }
  for(const [id,label] of [['busca','Buscar materiais'],['tipo','Filtrar formato'],['area','Filtrar por área']]){
   const field=document.getElementById(id);if(field)field.setAttribute('aria-label',translate(label));
+ }
+ for(const a of document.querySelectorAll('article h3 a,nav a[href^="./#"]')){
+ const u=new URL(a.href);if(lang==='pt')u.searchParams.delete('lang');else u.searchParams.set('lang',lang);a.href=u.href;
  }
  const input=document.getElementById('busca');if(input)input.placeholder=translate('Buscar por título ou assunto');
  observer.observe(document.body,{childList:true,subtree:true});
