@@ -24,6 +24,18 @@
     ]
   },
   {
+    "id": "imagens-abnt",
+    "type": "Livros PDF",
+    "area": "ABNT",
+    "name": "Imagens e ilustrações conforme as normas da ABNT",
+    "desc": "Como indicar a fonte de uma foto ou explicar o que mudou em uma figura adaptada? Aprenda a elaborar legendas, registrar licenças e apresentar gráficos em trabalhos acadêmicos.",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194279",
+    "label": "Acessar grátis no eduCAPES",
+    "pics": [
+      "capa-imagens-abnt.png"
+    ]
+  },
+  {
     "id": "programacao-em-c",
     "area": "Programação",
     "type": "Aulas PDF",
