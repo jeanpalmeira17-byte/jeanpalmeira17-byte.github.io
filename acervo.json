@@ -1,0 +1,54 @@
+[
+  {
+    "id": "html5",
+    "type": "Livros",
+    "area": "Programação",
+    "name": "HTML5 — Do Primeiro Código à Construção de Páginas Web",
+    "desc": "Do primeiro código à criação de páginas para a web. Edição digital disponível na loja Kindle.",
+    "url": "https://www.amazon.com.br/dp/B0HXGD79FN",
+    "label": "Comprar na Amazon",
+    "pics": [
+      "capa-html5.svg"
+    ]
+  },
+  {
+    "id": "abnt",
+    "type": "Livros PDF",
+    "area": "ABNT",
+    "name": "Referências bibliográficas conforme as normas da ABNT",
+    "desc": "Guia para organizar e apresentar as fontes de um trabalho acadêmico.",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194159",
+    "label": "Acessar grátis no eduCAPES",
+    "pics": []
+  },
+  {
+    "id": "slides",
+    "type": "Slides",
+    "area": "Programação",
+    "name": "Como o navegador lê um título?",
+    "desc": "Apresentação para projetar em sala e experimentar com a turma.",
+    "url": "#apresentacao",
+    "label": "Ver slides",
+    "pics": []
+  },
+  {
+    "id": "imagem",
+    "type": "Imagens",
+    "area": "Programação",
+    "name": "Anatomia de um elemento HTML",
+    "desc": "Compare a abertura, o conteúdo e o fechamento de um título.",
+    "url": "#figura",
+    "label": "Abrir imagem",
+    "pics": []
+  },
+  {
+    "id": "aulas",
+    "type": "Código",
+    "area": "Programação",
+    "name": "Olá, mundo!",
+    "desc": "Compare a primeira mensagem de um programa em C, Java e Python.",
+    "url": "https://github.com/jeanpalmeira17-byte/aulas-professor-jean-palmeira",
+    "label": "Explorar aulas",
+    "pics": []
+  }
+]
