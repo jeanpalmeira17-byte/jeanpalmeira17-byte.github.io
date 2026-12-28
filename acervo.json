@@ -111,5 +111,18 @@
       "capa-sensores-03.png"
     ],
     "free": ""
+  },
+  {
+    "id": "sensores-04",
+    "area": "Eletrônica",
+    "type": "Imagens",
+    "name": "Sensores industriais — Volume 4",
+    "desc": "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito maquetes isométricas em PNG com fundo transparente sobre sensores industriais de pressão, temperatura, condutividade, nível, corrente elétrica, torque, rotação e distância óptica. Licença CC BY-NC 4.0.",
+    "url": "sensores-04.html#galeria-sensores",
+    "label": "Ver 8 imagens",
+    "pics": [
+      "sensores-04/01-pressao-diferencial.png"
+    ],
+    "free": ""
   }
 ]
