@@ -348,7 +348,7 @@ Object.assign(labels,{
 const languages=['pt','en','es','fr','it'], key='biblioteca-idioma';
 const picker=document.getElementById('idioma-site');
 let lang='pt';
-try {const previous=localStorage.getItem(key);if(languages.includes(previous))lang=previous} catch {}
+// Português é o idioma inicial quando a URL não especifica outro idioma.
 const translate=(s)=>labels[s]?.[languages.indexOf(lang)-1]??s;
 const requested=new URLSearchParams(location.search).get('lang');
 if(languages.includes(requested)){lang=requested;try{localStorage.setItem(key,lang)}catch{}}
@@ -358,7 +358,7 @@ function phrase(s){
  if(s.endsWith(' PDF'))return translate(s.slice(0,-4))+' PDF';
  return s.replace(/^(.*?)([\s　]*[↗↓↑]| PDF| \(?\d+\)?)$/,(_,label,end)=>translate(label)+end);
 }
-window.addEventListener('pageshow',()=>{try{const saved=localStorage.getItem(key);if(languages.includes(saved)&&saved!==lang){lang=saved;render()}}catch{}});
+window.addEventListener('pageshow',()=>{const selected=new URLSearchParams(location.search).get('lang');const next=languages.includes(selected)?selected:'pt';if(next!==lang){lang=next;render()}});
 const originals=new WeakMap();
 const observer=new MutationObserver(render);
 function render(){
