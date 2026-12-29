@@ -163,5 +163,18 @@
       "capa-cloud-computing-v2.jpg"
     ],
     "free": ""
+  },
+  {
+    "id": "computacao-nuvem-v3",
+    "area": "Programação",
+    "type": "Livros",
+    "name": "Computação em Nuvem — Legislação brasileira e proteção de dados, Volume 3",
+    "desc": "Como proteger os dados dos estudantes ao usar serviços em nuvem? Oito capítulos com exemplos de sala de aula, atividades comentadas e um laboratório de 50 minutos sobre a LGPD, o compartilhamento de arquivos e a resposta a incidentes.",
+    "url": "https://educapes.capes.gov.br/",
+    "label": "Portal eduCAPES",
+    "pics": [
+      "capa-computacao-nuvem-v3.jpg"
+    ],
+    "free": ""
   }
 ]
