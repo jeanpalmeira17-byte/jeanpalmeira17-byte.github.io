@@ -137,5 +137,18 @@
       "capa-computacao-nuvem.jpg"
     ],
     "free": ""
+  },
+  {
+    "id": "computacao-nuvem-v2",
+    "area": "Programação",
+    "type": "Livros",
+    "name": "Computação em Nuvem — Desafios e alternativas para o ensino em sala de aula, Volume 2",
+    "desc": "Discussão sobre o ensino de computação em nuvem em sala de aula, com alternativas para lidar com a falta de computadores, internet e infraestrutura.",
+    "url": "",
+    "label": "",
+    "pics": [
+      "capa-computacao-nuvem-v2.jpg"
+    ],
+    "free": ""
   }
 ]
