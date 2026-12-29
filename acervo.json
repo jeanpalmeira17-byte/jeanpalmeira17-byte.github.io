@@ -105,7 +105,7 @@
     "type": "Imagens",
     "name": "Sensores industriais — Volume 3",
     "desc": "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito imagens em PNG com fundo transparente para aulas e apostilas sobre encoder rotativo, sensor capacitivo, vazão, pH, vibração, distância a laser, umidade do ar e fumaça. Licença CC BY-NC 4.0.",
-    "url": "https://educapes.capes.gov.br/handle/capes/1194260",
+    "url": "https://educapes.capes.gov.br/",
     "label": "Ver 8 imagens no eduCAPES",
     "pics": [
       "capa-sensores-03.png"
@@ -118,8 +118,8 @@
     "type": "Imagens",
     "name": "Sensores industriais — Volume 4",
     "desc": "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito maquetes isométricas em PNG com fundo transparente sobre sensores industriais de pressão, temperatura, condutividade, nível, corrente elétrica, torque, rotação e distância óptica. Licença CC BY-NC 4.0.",
-    "url": "sensores-04.html#galeria-sensores",
-    "label": "Ver 8 imagens",
+    "url": "https://educapes.capes.gov.br/",
+    "label": "Portal eduCAPES",
     "pics": [
       "sensores-04/01-pressao-diferencial.png"
     ],
@@ -131,8 +131,8 @@
     "type": "Livros PDF",
     "name": "Computação em Nuvem — Guia Prático, Volume 1",
     "desc": "Guia prático de computação em nuvem com fundamentos, modelos de serviço, armazenamento, segurança, custos, exercícios e laboratório orientado.",
-    "url": "https://jeanpalmeira17-byte.github.io/computacao-em-nuvem-volume-1.pdf",
-    "label": "Baixar livro em PDF",
+    "url": "https://educapes.capes.gov.br/",
+    "label": "Portal eduCAPES",
     "pics": [
       "capa-computacao-nuvem.jpg"
     ],
