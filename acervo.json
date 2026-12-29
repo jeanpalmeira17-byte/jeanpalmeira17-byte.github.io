@@ -150,5 +150,18 @@
       "capa-computacao-nuvem-v2.jpg"
     ],
     "free": ""
+  },
+  {
+    "id": "cloud-computing-v2",
+    "area": "Programação",
+    "type": "Livros",
+    "name": "Cloud Computing — Challenges and Alternatives for Classroom Teaching, Volume 2",
+    "desc": "English edition. Classroom activities for teaching cloud computing with limited computers or unreliable internet access, including Google Drive and Google Colab exercises.",
+    "url": "https://educapes.capes.gov.br/",
+    "label": "Portal eduCAPES",
+    "pics": [
+      "capa-cloud-computing-v2.jpg"
+    ],
+    "free": ""
   }
 ]
