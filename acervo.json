@@ -124,5 +124,18 @@
       "sensores-04/01-pressao-diferencial.png"
     ],
     "free": ""
+  },
+  {
+    "id": "computacao-nuvem",
+    "area": "Programação",
+    "type": "Livros PDF",
+    "name": "Computação em Nuvem — Guia Prático, Volume 1",
+    "desc": "Guia prático de computação em nuvem com fundamentos, modelos de serviço, armazenamento, segurança, custos, exercícios e laboratório orientado.",
+    "url": "https://jeanpalmeira17-byte.github.io/computacao-em-nuvem-volume-1.pdf",
+    "label": "Baixar livro em PDF",
+    "pics": [
+      "capa-computacao-nuvem.jpg"
+    ],
+    "free": ""
   }
 ]
