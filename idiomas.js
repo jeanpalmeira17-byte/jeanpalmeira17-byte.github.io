@@ -345,6 +345,86 @@ Object.assign(labels,{
   "Al mio collega e amico Helder, grazie per l’amicizia nata lavorando insieme. La tua dedizione all’istruzione e alla tecnologia a Rio de Janeiro ispira il mio percorso di docente."
  ]
 });
+Object.assign(labels,{
+ "Portal eduCAPES": [
+  "eduCAPES portal",
+  "Portal eduCAPES",
+  "Portail eduCAPES",
+  "Portale eduCAPES"
+ ],
+ "Guia prático de computação em nuvem com fundamentos, modelos de serviço, armazenamento, segurança, custos, exercícios e laboratório orientado.": [
+  "A practical introduction to cloud computing, service models, storage, security and costs, with exercises and a guided lab.",
+  "Una introducción práctica a la computación en la nube, los modelos de servicio, el almacenamiento, la seguridad y los costes, con ejercicios y un laboratorio guiado.",
+  "Une introduction pratique au cloud, aux modèles de service, au stockage, à la sécurité et aux coûts, avec exercices et travaux pratiques guidés.",
+  "Una guida al cloud computing, ai modelli di servizio, allo spazio di archiviazione, alla sicurezza e ai costi, con esercizi e un laboratorio guidato."
+ ],
+ "Discussão sobre o ensino de computação em nuvem em sala de aula, com alternativas para lidar com a falta de computadores, internet e infraestrutura.": [
+  "How to teach cloud computing when classrooms have limited access to computers, reliable internet or equipment.",
+  "Cómo enseñar computación en la nube cuando faltan equipos, conexión a internet o infraestructura en el aula.",
+  "Comment enseigner le cloud quand la classe manque d’ordinateurs, de connexion Internet ou d’équipements.",
+  "Come insegnare il cloud computing quando in classe mancano computer, connessione a Internet o infrastrutture."
+ ],
+ "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito maquetes isométricas em PNG com fundo transparente sobre sensores industriais de pressão, temperatura, condutividade, nível, corrente elétrica, torque, rotação e distância óptica. Licença CC BY-NC 4.0.": [
+  "Independent academic work · Palmeira Santos, Jean\n\nEight transparent PNG models of industrial sensors for pressure, temperature, conductivity, level, electric current, torque, rotation and optical distance. CC BY-NC 4.0.",
+  "Producción académica independiente · Palmeira Santos, Jean\n\nOcho maquetas PNG con fondo transparente de sensores industriales de presión, temperatura, conductividad, nivel, corriente, par, rotación y distancia óptica. CC BY-NC 4.0.",
+  "Production universitaire indépendante · Palmeira Santos, Jean\n\nHuit maquettes PNG sur fond transparent de capteurs industriels de pression, température, conductivité, niveau, courant, couple, rotation et distance optique. CC BY-NC 4.0.",
+  "Produzione accademica indipendente · Palmeira Santos, Jean\n\nOtto modelli PNG trasparenti di sensori industriali di pressione, temperatura, conducibilità, livello, corrente, coppia, rotazione e distanza ottica. CC BY-NC 4.0."
+ ],
+ "Galeria de sensores": [
+  "Sensor gallery",
+  "Galería de sensores",
+  "Galerie des capteurs",
+  "Galleria dei sensori"
+ ],
+ "Pressão diferencial": [
+  "Differential pressure",
+  "Presión diferencial",
+  "Pression différentielle",
+  "Pressione differenziale"
+ ],
+ "Temperatura": [
+  "Temperature",
+  "Temperatura",
+  "Température",
+  "Temperatura"
+ ],
+ "Condutividade": [
+  "Conductivity",
+  "Conductividad",
+  "Conductivité",
+  "Conducibilità"
+ ],
+ "Nível ultrassônico": [
+  "Ultrasonic level",
+  "Nivel ultrasónico",
+  "Niveau par ultrasons",
+  "Livello a ultrasuoni"
+ ],
+ "Corrente elétrica": [
+  "Electric current",
+  "Corriente eléctrica",
+  "Courant électrique",
+  "Corrente elettrica"
+ ],
+ "Torque": [
+  "Torque",
+  "Par",
+  "Couple",
+  "Coppia"
+ ],
+ "Rotação": [
+  "Rotation",
+  "Rotación",
+  "Rotation",
+  "Rotazione"
+ ],
+ "Distância óptica": [
+  "Optical distance",
+  "Distancia óptica",
+  "Distance optique",
+  "Distanza ottica"
+ ]
+});
 const languages=['pt','en','es','fr','it'], key='biblioteca-idioma';
 const picker=document.getElementById('idioma-site');
 let lang='pt';
@@ -366,7 +446,7 @@ function render(){
  document.documentElement.lang=lang==='pt'?'pt-BR':lang;
  picker.value=lang;
  picker.setAttribute('aria-label',translate('Idioma'));
- const selector='nav a,header section>small,header section>h1 span,header section>p,header section>.cta,header svg text,#acervo,#tipo option,#area option,article>small,article summary,article details p,aside h2,aside p,.actions a,.actions button,#zero,footer a,#gal button,#gal a,aside small';
+ const selector='.sensor-gallery h2,.sensor-item span,nav a,header section>small,header section>h1 span,header section>p,header section>.cta,header svg text,#acervo,#tipo option,#area option,article>small,article summary,article details p,aside h2,aside p,.actions a,.actions button,#zero,footer a,#gal button,#gal a,aside small';
  for(const el of document.querySelectorAll(selector)){
   
   for(const node of el.childNodes){
