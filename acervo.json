@@ -131,8 +131,8 @@
     "type": "Livros",
     "name": "Computação em Nuvem — Guia Prático, Volume 1",
     "desc": "Guia prático de computação em nuvem com fundamentos, modelos de serviço, armazenamento, segurança, custos, exercícios e laboratório orientado.",
-    "url": "https://educapes.capes.gov.br/",
-    "label": "Portal eduCAPES",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194326",
+    "label": "Acessar grátis no eduCAPES",
     "pics": [
       "capa-computacao-nuvem.jpg"
     ],
@@ -144,8 +144,8 @@
     "type": "Livros",
     "name": "Computação em Nuvem — Desafios e alternativas para o ensino em sala de aula, Volume 2",
     "desc": "Discussão sobre o ensino de computação em nuvem em sala de aula, com alternativas para lidar com a falta de computadores, internet e infraestrutura.",
-    "url": "https://educapes.capes.gov.br/",
-    "label": "Portal eduCAPES",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194327",
+    "label": "Acessar grátis no eduCAPES",
     "pics": [
       "capa-computacao-nuvem-v2.jpg"
     ],
@@ -157,8 +157,8 @@
     "type": "Livros",
     "name": "Cloud Computing — Challenges and Alternatives for Classroom Teaching, Volume 2",
     "desc": "English edition. Classroom activities for teaching cloud computing with limited computers or unreliable internet access, including Google Drive and Google Colab exercises.",
-    "url": "https://educapes.capes.gov.br/",
-    "label": "Portal eduCAPES",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194328",
+    "label": "Acessar grátis no eduCAPES",
     "pics": [
       "capa-cloud-computing-v2.jpg"
     ],
@@ -170,8 +170,8 @@
     "type": "Livros",
     "name": "Computação em Nuvem — Legislação brasileira e proteção de dados, Volume 3",
     "desc": "Como proteger os dados dos estudantes ao usar serviços em nuvem? Oito capítulos com exemplos de sala de aula, atividades comentadas e um laboratório de 50 minutos sobre a LGPD, o compartilhamento de arquivos e a resposta a incidentes.",
-    "url": "https://educapes.capes.gov.br/",
-    "label": "Portal eduCAPES",
+    "url": "https://educapes.capes.gov.br/handle/capes/1194303",
+    "label": "Acessar grátis no eduCAPES",
     "pics": [
       "capa-computacao-nuvem-v3.jpg"
     ],
