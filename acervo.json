@@ -176,5 +176,18 @@
       "capa-computacao-nuvem-v3.jpg"
     ],
     "free": ""
+  },
+  {
+    "id": "sensores-05",
+    "area": "Eletrônica",
+    "type": "Imagens",
+    "name": "Sensores industriais — Volume 5",
+    "desc": "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito maquetes isométricas em PNG com fundo transparente sobre sensores industriais de pH, turbidez, oxigênio dissolvido, vazamento de água, força de compressão, espessura, inclinação e direção do vento. Licença CC BY-NC 4.0.",
+    "url": "https://jeanpalmeira17-byte.github.io/sensores-05.html#galeria",
+    "label": "Ver as oito imagens",
+    "pics": [
+      "sensores-05/01-ph.png"
+    ],
+    "free": ""
   }
 ]
