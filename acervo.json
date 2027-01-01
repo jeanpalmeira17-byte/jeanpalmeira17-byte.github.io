@@ -189,5 +189,18 @@
       "sensores-05/01-ph.png"
     ],
     "free": ""
+  },
+  {
+    "id": "sensores-06",
+    "area": "Eletrônica",
+    "type": "Imagens",
+    "name": "Sensores industriais — Volume 6",
+    "desc": "Produção acadêmica independente; Palmeira Santos, Jean\n\nOito maquetes isométricas em PNG com fundo transparente para aulas de automação industrial. Compare como os sensores detectam posição, identificam embalagens e verificam a presença de tampas. Ilustrações criadas com auxílio de IA em 2027. Licença CC BY-NC 4.0.",
+    "url": "https://jeanpalmeira17-byte.github.io/sensores-06.html#galeria",
+    "label": "Ver as oito imagens",
+    "pics": [
+      "sensores-06/01-fim-de-curso.png"
+    ],
+    "free": ""
   }
 ]
